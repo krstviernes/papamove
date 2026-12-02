@@ -1,0 +1,26 @@
+info:
+  name: 04 - Update My Profile
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:5001/me
+  headers:
+    - name: webdevtpapamove
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJkeW9zYUBwYXBhbW92ZS5waCIsInRpbWUiOiJXZWQgRGVjIDAyIDIwMjYgMDk6NTM6MjcgR01UKzA4MDAgKFBoaWxpcHBpbmUgU3RhbmRhcmQgVGltZSkiLCJpYXQiOjE3OTYxNzY0MDcsImV4cCI6MTc5NjE3NzMwN30.6gP4QRc1hivvkAzItBAJ9zJfBjeAJM-NqN0OBeNGxog
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Anne Cortez",
+        "address": "1 Cupertino Drive, San Francisco, California"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
